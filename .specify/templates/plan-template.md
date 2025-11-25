@@ -31,7 +31,15 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+*   **Spec-Driven Development**: Does this plan derive directly from a clear and measurable specification?
+*   **Clarity & Structure**: Is the proposed architecture clear, well-structured, and easy to understand?
+*   **Simplicity**: Is this the simplest viable solution? Have all unnecessary complexities been removed?
+*   **Modular and Reusable Design**: Are components designed to be modular and reusable?
+*   **User Intent Priority**: Does the plan directly address and prioritize the user's instructions and goals?
+*   **Quality and Review**: Does the plan include clear steps for self-review and quality checks?
+*   **Consistency**: Does the plan align with the project's existing style, tone, and structure?
+*   **Ethical & Safe Behavior**: Does the plan account for safety, privacy, and ethical considerations? No hardcoded secrets, etc.
+*   **Transparency**: Is the reasoning for technical decisions clear and transparent?
 
 ## Project Structure
 
