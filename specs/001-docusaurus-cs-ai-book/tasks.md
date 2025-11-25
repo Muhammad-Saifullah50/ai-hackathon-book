@@ -35,6 +35,7 @@ description: "Task list for Docusaurus Book feature implementation"
 - [ ] T007 [P] Implement Light/Dark mode toggle: `docusaurus.config.js`, `src/theme/root.js`
 - [ ] T008 [P] Add search functionality (e.g., Docusaurus default local search or Algolia): `docusaurus.config.js`
 - [ ] T009 Set up deployment configuration for GitHub Pages: `.github/workflows/deploy.yml` (or similar for Vercel/Netlify)
+- [ ] T010 Set up testing framework (Jest, React Testing Library): `jest.config.js`, `package.json`
 
 ---
 
@@ -42,12 +43,13 @@ description: "Task list for Docusaurus Book feature implementation"
 
 **Purpose**: Establish the basic content structure and implement reusable custom UI components.
 
-- [ ] T010 Scaffold `intro.md` and main `docs/` folder structure for 8 chapters: `docs/`
-- [ ] T011 Create category definitions for each chapter: `docs/<chapter-name>/_category_.json`
-- [ ] T012 Ensure auto-generated Table of Contents is enabled for MDX files: `docusaurus.config.js`
-- [ ] T013 Implement custom shadcn/ui Alerts component: `src/components/shadcn/Alert.tsx`
-- [ ] T014 Implement custom shadcn/ui Callouts component: `src/components/shadcn/Callout.tsx`
-- [ ] T015 Implement custom shadcn/ui Cards component: `src/components/shadcn/Card.tsx`
+- [ ] T011 Scaffold `intro.md` and main `docs/` folder structure for 8 chapters: `docs/`
+- [ ] T012 Create category definitions for each chapter: `docs/<chapter-name>/_category_.json`
+- [ ] T013 Ensure auto-generated Table of Contents is enabled for MDX files: `docusaurus.config.js`
+- [ ] T014 Implement custom shadcn/ui Alerts component: `src/components/shadcn/Alert.tsx`
+- [ ] T015 Implement custom shadcn/ui Callouts component: `src/components/shadcn/Callout.tsx`
+- [ ] T016 Implement custom shadcn/ui Cards component: `src/components/shadcn/Card.tsx`
+- [ ] T017 Configure Docusaurus versioning for future editions: `docusaurus.config.js`
 
 ---
 
@@ -59,11 +61,11 @@ description: "Task list for Docusaurus Book feature implementation"
 
 ### Implementation for US1
 
-- [ ] T016 [US1] Create `index.md` for Chapter 1: `docs/01-introduction/index.md`
-- [ ] T017 [US1] Write content for "What is AI?": `docs/01-introduction/what-is-ai.md`
-- [ ] T018 [US1] Write content for "History of AI in learning": `docs/01-introduction/history-of-ai-in-learning.md`
-- [ ] T019 [US1] Write content for "Why this topic matters today": `docs/01-introduction/why-it-matters.md`
-- [ ] T020 [US1] Add Chapter 1 and its sections to `sidebars.js`: `sidebars.js`
+- [ ] T018 [US1] Create `index.md` for Chapter 1: `docs/01-introduction/index.md`
+- [ ] T019 [US1] Write content for "What is AI?": `docs/01-introduction/what-is-ai.md`
+- [ ] T020 [US1] Write content for "History of AI in learning": `docs/01-introduction/history-of-ai-in-learning.md`
+- [ ] T021 [US1] Write content for "Why this topic matters today": `docs/01-introduction/why-it-matters.md`
+- [ ] T022 [US1] Add Chapter 1 and its sections to `sidebars.js`: `sidebars.js`
 
 ---
 
@@ -75,11 +77,11 @@ description: "Task list for Docusaurus Book feature implementation"
 
 ### Implementation for US2
 
-- [ ] T021 [US2] Create `index.md` for Chapter 2: `docs/02-foundations/index.md`
-- [ ] T022 [US2] Write content for "Importance of CS fundamentals": `docs/02-foundations/importance-of-fundamentals.md`
-- [ ] T023 [US2] Write content for "Problem-solving mindset": `docs/02-foundations/problem-solving-mindset.md`
-- [ ] T024 [US2] Write content for "Algorithms, logic, and abstraction": `docs/02-foundations/algorithms-logic-abstraction.md`
-- [ ] T025 [US2] Add Chapter 2 and its sections to `sidebars.js`: `sidebars.js`
+- [ ] T023 [US2] Create `index.md` for Chapter 2: `docs/02-foundations/index.md`
+- [ ] T024 [US2] Write content for "Importance of CS fundamentals": `docs/02-foundations/importance-of-fundamentals.md`
+- [ ] T025 [US2] Write content for "Problem-solving mindset": `docs/02-foundations/problem-solving-mindset.md`
+- [ ] T026 [US2] Write content for "Algorithms, logic, and abstraction": `docs/02-foundations/algorithms-logic-abstraction.md`
+- [ ] T027 [US2] Add Chapter 2 and its sections to `sidebars.js`: `sidebars.js`
 
 ---
 
@@ -91,12 +93,12 @@ description: "Task list for Docusaurus Book feature implementation"
 
 ### Implementation for US3
 
-- [ ] T026 [US3] Create `index.md` for Chapter 3: `docs/03-ai-changing-learning/index.md`
-- [ ] T027 [US3] Write content for "Personalized learning": `docs/03-ai-changing-learning/personalized-learning.md`
-- [ ] T028 [US3] Write content for "Intelligent tutoring systems": `docs/03-ai-changing-learning/intelligent-tutoring-systems.md`
-- [ ] T029 [US3] Write content for "Automated feedback and assessment": `docs/03-ai-changing-learning/automated-feedback.md`
-- [ ] T030 [US3] Write content for "AI-powered learning platforms": `docs/03-ai-changing-learning/ai-powered-platforms.md`
-- [ ] T031 [US3] Add Chapter 3 and its sections to `sidebars.js`: `sidebars.js`
+- [ ] T028 [US3] Create `index.md` for Chapter 3: `docs/03-ai-changing-learning/index.md`
+- [ ] T029 [US3] Write content for "Personalized learning": `docs/03-ai-changing-learning/personalized-learning.md`
+- [ ] T030 [US3] Write content for "Intelligent tutoring systems": `docs/03-ai-changing-learning/intelligent-tutoring-systems.md`
+- [ ] T031 [US3] Write content for "Automated feedback and assessment": `docs/03-ai-changing-learning/automated-feedback.md`
+- [ ] T032 [US3] Write content for "AI-powered learning platforms": `docs/03-ai-changing-learning/ai-powered-platforms.md`
+- [ ] T033 [US3] Add Chapter 3 and its sections to `sidebars.js`: `sidebars.js`
 
 ---
 
@@ -108,12 +110,12 @@ description: "Task list for Docusaurus Book feature implementation"
 
 ### Implementation for US4
 
-- [ ] T032 [US4] Create `index.md` for Chapter 4: `docs/04-ai-tools/index.md`
-- [ ] T033 [US4] Write content for "Code assistants (ChatGPT, Claude, Copilot, etc.)": `docs/04-ai-tools/code-assistants.md`
-- [ ] T034 [US4] Write content for "AI debugging tools": `docs/04-ai-tools/ai-debugging-tools.md`
-- [ ] T035 [US4] Write content for "Automated testing assistance": `docs/04-ai-tools/automated-testing.md`
-- [ ] T036 [US4] Write content for "AI in documentation and research": `docs/04-ai-tools/ai-in-documentation.md`
-- [ ] T037 [US4] Add Chapter 4 and its sections to `sidebars.js`: `sidebars.js`
+- [ ] T034 [US4] Create `index.md` for Chapter 4: `docs/04-ai-tools/index.md`
+- [ ] T035 [US4] Write content for "Code assistants (ChatGPT, Claude, Copilot, etc.)": `docs/04-ai-tools/code-assistants.md`
+- [ ] T036 [US4] Write content for "AI debugging tools": `docs/04-ai-tools/ai-debugging-tools.md`
+- [ ] T037 [US4] Write content for "Automated testing assistance": `docs/04-ai-tools/automated-testing.md`
+- [ ] T038 [US4] Write content for "AI in documentation and research": `docs/04-ai-tools/ai-in-documentation.md`
+- [ ] T039 [US4] Add Chapter 4 and its sections to `sidebars.js`: `sidebars.js`
 
 ---
 
@@ -125,12 +127,12 @@ description: "Task list for Docusaurus Book feature implementation"
 
 ### Implementation for US5
 
-- [ ] T038 [US5] Create `index.md` for Chapter 5: `docs/05-modern-curriculum/index.md`
-- [ ] T039 [US5] Write content for "What topics remain essential?": `docs/05-modern-curriculum/essential-topics.md`
-- [ ] T040 [US5] Write content for "What new topics must be added?": `docs/05-modern-curriculum/new-topics.md`
-- [ ] T041 [US5] Write content for "Should we still teach programming?": `docs/05-modern-curriculum/teach-programming.md`
-- [ ] T042 [US5] Write content for "Role of math and theory": `docs/05-modern-curriculum/math-and-theory.md`
-- [ ] T043 [US5] Add Chapter 5 and its sections to `sidebars.js`: `sidebars.js`
+- [ ] T040 [US5] Create `index.md` for Chapter 5: `docs/05-modern-curriculum/index.md`
+- [ ] T041 [US5] Write content for "What topics remain essential?": `docs/05-modern-curriculum/essential-topics.md`
+- [ ] T042 [US5] Write content for "What new topics must be added?": `docs/05-modern-curriculum/new-topics.md`
+- [ ] T043 [US5] Write content for "Should we still teach programming?": `docs/05-modern-curriculum/teach-programming.md`
+- [ ] T044 [US5] Write content for "Role of math and theory": `docs/05-modern-curriculum/math-and-theory.md`
+- [ ] T045 [US5] Add Chapter 5 and its sections to `sidebars.js`: `sidebars.js`
 
 ---
 
@@ -142,12 +144,12 @@ description: "Task list for Docusaurus Book feature implementation"
 
 ### Implementation for US6
 
-- [ ] T044 [US6] Create `index.md` for Chapter 6: `docs/06-practical-ai-skills/index.md`
-- [ ] T045 [US6] Write content for "Prompt engineering basics": `docs/06-practical-ai-skills/prompt-engineering.md`
-- [ ] T046 [US6] Write content for "Using AI for learning CS fundamentals": `docs/06-practical-ai-skills/ai-for-learning.md`
-- [ ] T047 [US6] Write content for "AI for projects and research": `docs/06-practical-ai-skills/ai-for-projects-research.md`
-- [ ] T048 [US6] Write content for "Ethical & responsible usage": `docs/06-practical-ai-skills/ethical-usage.md`
-- [ ] T049 [US6] Add Chapter 6 and its sections to `sidebars.js`: `sidebars.js`
+- [ ] T046 [US6] Create `index.md` for Chapter 6: `docs/06-practical-ai-skills/index.md`
+- [ ] T047 [US6] Write content for "Prompt engineering basics": `docs/06-practical-ai-skills/prompt-engineering.md`
+- [ ] T048 [US6] Write content for "Using AI for learning CS fundamentals": `docs/06-practical-ai-skills/ai-for-learning.md`
+- [ ] T049 [US6] Write content for "AI for projects and research": `docs/06-practical-ai-skills/ai-for-projects-research.md`
+- [ ] T050 [US6] Write content for "Ethical & responsible usage": `docs/06-practical-ai-skills/ethical-usage.md`
+- [ ] T051 [US6] Add Chapter 6 and its sections to `sidebars.js`: `sidebars.js`
 
 ---
 
@@ -159,12 +161,12 @@ description: "Task list for Docusaurus Book feature implementation"
 
 ### Implementation for US7
 
-- [ ] T050 [US7] Create `index.md` for Chapter 7: `docs/07-future-careers/index.md`
-- [ ] T051 [US7] Write content for "Jobs changing because of AI": `docs/07-future-careers/jobs-changing.md`
-- [ ] T052 [US7] Write content for "New roles created by AI": `docs/07-future-careers/new-roles.md`
-- [ ] T053 [US7] Write content for "Skills that will always matter": `docs/07-future-careers/always-matter-skills.md`
-- [ ] T054 [US7] Write content for "How students can stay future-proof": `docs/07-future-careers/future-proof.md`
-- [ ] T055 [US7] Add Chapter 7 and its sections to `sidebars.js`: `sidebars.js`
+- [ ] T052 [US7] Create `index.md` for Chapter 7: `docs/07-future-careers/index.md`
+- [ ] T053 [US7] Write content for "Jobs changing because of AI": `docs/07-future-careers/jobs-changing.md`
+- [ ] T054 [US7] Write content for "New roles created by AI": `docs/07-future-careers/new-roles.md`
+- [ ] T055 [US7] Write content for "Skills that will always matter": `docs/07-future-careers/always-matter-skills.md`
+- [ ] T056 [US7] Write content for "How students can stay future-proof": `docs/07-future-careers/future-proof.md`
+- [ ] T057 [US7] Add Chapter 7 and its sections to `sidebars.js`: `sidebars.js`
 
 ---
 
@@ -176,11 +178,11 @@ description: "Task list for Docusaurus Book feature implementation"
 
 ### Implementation for US8
 
-- [ ] T056 [US8] Create `index.md` for Chapter 8: `docs/08-ai-learning-system/index.md`
-- [ ] T057 [US8] Write content for "Personal study workflow with AI": `docs/08-ai-learning-system/personal-workflow.md`
-- [ ] T058 [US8] Write content for "Recommended tools and resources": `docs/08-ai-learning-system/tools-resources.md`
-- [ ] T059 [US8] Write content for "How to keep learning continuously": `docs/08-ai-learning-system/continuous-learning.md`
-- [ ] T060 [US8] Add Chapter 8 and its sections to `sidebars.js`: `sidebars.js`
+- [ ] T058 [US8] Create `index.md` for Chapter 8: `docs/08-ai-learning-system/index.md`
+- [ ] T059 [US8] Write content for "Personal study workflow with AI": `docs/08-ai-learning-system/personal-workflow.md`
+- [ ] T060 [US8] Write content for "Recommended tools and resources": `docs/08-ai-learning-system/tools-resources.md`
+- [ ] T061 [US8] Write content for "How to keep learning continuously": `docs/08-ai-learning-system/continuous-learning.md`
+- [ ] T062 [US8] Add Chapter 8 and its sections to `sidebars.js`: `sidebars.js`
 
 ---
 
@@ -188,12 +190,12 @@ description: "Task list for Docusaurus Book feature implementation"
 
 **Purpose**: Finalize the book, ensure quality, and prepare for deployment.
 
-- [ ] T061 Create `README.md` explaining book purpose, how to run Docusaurus, and how to contribute: `README.md`
-- [ ] T062 Ensure Docusaurus site builds without errors: `package.json` (`npm run build` command)
-- [ ] T063 Verify clean navigation structure (sidebar, TOC, links): `docs/`, `sidebars.js`
-- [ ] T064 Verify content is ready for RAG indexing (e.g., clear headings, self-contained sections): `docs/`
-- [ ] T065 Review overall consistency and tone across all chapters: `docs/`
-- [ ] T066 Verify deployment to GitHub Pages (or chosen platform) is configured and ready: `.github/workflows/deploy.yml`
+- [ ] T063 Create `README.md` explaining book purpose, how to run Docusaurus, and how to contribute: `README.md`
+- [ ] T064 Ensure Docusaurus site builds without errors: `package.json` (`npm run build` command)
+- [ ] T065 Verify clean navigation structure (sidebar, TOC, links): `docs/`, `sidebars.js`
+- [ ] T066 Verify content is ready for RAG indexing (e.g., clear headings, self-contained sections): `docs/`
+- [ ] T067 Review overall consistency and tone across all chapters: `docs/`
+- [ ] T068 Verify deployment to GitHub Pages (or chosen platform) is configured and ready: `.github/workflows/deploy.yml`
 
 ---
 
