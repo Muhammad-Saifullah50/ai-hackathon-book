@@ -1,0 +1,26 @@
+{
+  "id": "foundations/core-cs-concepts",
+  "title": "Core CS concepts",
+  "description": "At the heart of computer science lie several immutable concepts:",
+  "source": "@site/docs/02-foundations/core-cs-concepts.mdx",
+  "sourceDirName": "02-foundations",
+  "slug": "/foundations/core-cs-concepts",
+  "permalink": "/docs/foundations/core-cs-concepts",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/02-foundations/core-cs-concepts.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Core CS concepts"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Computing systems overview",
+    "permalink": "/docs/foundations/computing-systems-overview"
+  },
+  "next": {
+    "title": "Historical evolution",
+    "permalink": "/docs/foundations/historical-evolution"
+  }
+}

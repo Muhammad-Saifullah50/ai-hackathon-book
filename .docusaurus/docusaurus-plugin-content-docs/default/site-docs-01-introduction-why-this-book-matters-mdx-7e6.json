@@ -1,0 +1,26 @@
+{
+  "id": "introduction/why-this-book-matters",
+  "title": "Why this book matters",
+  "description": "This book explores the crucial intersection of Computer Science Education and the rapidly evolving field of Artificial Intelligence. In an era where AI is reshaping industries, daily life, and the very nature of work, understanding its implications for how we learn and teach computer science is more critical than ever. We delve into how AI tools can enhance learning, redefine curricula, and prepare students for a future where human-AI collaboration is paramount.",
+  "source": "@site/docs/01-introduction/why-this-book-matters.mdx",
+  "sourceDirName": "01-introduction",
+  "slug": "/introduction/why-this-book-matters",
+  "permalink": "/docs/introduction/why-this-book-matters",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/01-introduction/why-this-book-matters.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Why this book matters"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "What AI changed",
+    "permalink": "/docs/introduction/what-ai-changed"
+  },
+  "next": {
+    "title": "Foundations of Computer Science",
+    "permalink": "/docs/category/foundations-of-computer-science"
+  }
+}

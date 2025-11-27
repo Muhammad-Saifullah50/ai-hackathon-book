@@ -1,0 +1,26 @@
+{
+  "id": "modern-curriculum/why-traditional-curriculum-fails",
+  "title": "Why traditional curriculum fails",
+  "description": "Traditional curricula, often designed for an industrial age economy, typically emphasize the acquisition of facts, rote memorization, and standardized testing. While foundational knowledge remains important, this approach falls short in preparing students for a world increasingly powered by AI.",
+  "source": "@site/docs/05-modern-curriculum/why-traditional-curriculum-fails.mdx",
+  "sourceDirName": "05-modern-curriculum",
+  "slug": "/modern-curriculum/why-traditional-curriculum-fails",
+  "permalink": "/docs/modern-curriculum/why-traditional-curriculum-fails",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/05-modern-curriculum/why-traditional-curriculum-fails.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Why traditional curriculum fails"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Project-based learning with AI",
+    "permalink": "/docs/modern-curriculum/project-based-learning-with-ai"
+  },
+  "next": {
+    "title": "Practical AI Skills",
+    "permalink": "/docs/category/practical-ai-skills"
+  }
+}

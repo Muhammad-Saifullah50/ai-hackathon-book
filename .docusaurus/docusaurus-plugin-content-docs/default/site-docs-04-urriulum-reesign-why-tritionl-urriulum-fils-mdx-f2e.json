@@ -1,0 +1,26 @@
+{
+  "id": "urriulum-reesign/why-tritionl-urriulum-fils",
+  "title": "Why traditional curriculum fails",
+  "description": "Hardcoded content for Why traditional curriculum fails...",
+  "source": "@site/docs/04-urriulum-reesign/why-tritionl-urriulum-fils.mdx",
+  "sourceDirName": "04-urriulum-reesign",
+  "slug": "/urriulum-reesign/why-tritionl-urriulum-fils",
+  "permalink": "/docs/urriulum-reesign/why-tritionl-urriulum-fils",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/04-urriulum-reesign/why-tritionl-urriulum-fils.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Why traditional curriculum fails"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Project-based learning with AI",
+    "permalink": "/docs/urriulum-reesign/projet-se-lerning-with-i"
+  },
+  "next": {
+    "title": "Modern Curriculum",
+    "permalink": "/docs/category/modern-curriculum"
+  }
+}

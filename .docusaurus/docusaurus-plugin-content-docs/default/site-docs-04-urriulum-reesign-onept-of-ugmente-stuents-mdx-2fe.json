@@ -1,0 +1,26 @@
+{
+  "id": "urriulum-reesign/onept-of-ugmente-stuents",
+  "title": "Concept of \"Augmented Students\"",
+  "description": "Hardcoded content for Concept of Augmented Students...",
+  "source": "@site/docs/04-urriulum-reesign/onept-of-ugmente-stuents.mdx",
+  "sourceDirName": "04-urriulum-reesign",
+  "slug": "/urriulum-reesign/onept-of-ugmente-stuents",
+  "permalink": "/docs/urriulum-reesign/onept-of-ugmente-stuents",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/04-urriulum-reesign/onept-of-ugmente-stuents.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Concept of \"Augmented Students\""
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Integrating AI tools into coursework",
+    "permalink": "/docs/urriulum-reesign/integrting-i-tools-into-oursework"
+  },
+  "next": {
+    "title": "Project-based learning with AI",
+    "permalink": "/docs/urriulum-reesign/projet-se-lerning-with-i"
+  }
+}

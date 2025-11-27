@@ -1,0 +1,26 @@
+{
+  "id": "future-of-omputer-siene-eution/next-gen-lssrooms",
+  "title": "Next-gen classrooms",
+  "description": "Hardcoded content for Next-gen classrooms...",
+  "source": "@site/docs/07-future-of-omputer-siene-eution/next-gen-lssrooms.mdx",
+  "sourceDirName": "07-future-of-omputer-siene-eution",
+  "slug": "/future-of-omputer-siene-eution/next-gen-lssrooms",
+  "permalink": "/docs/future-of-omputer-siene-eution/next-gen-lssrooms",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/07-future-of-omputer-siene-eution/next-gen-lssrooms.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Next-gen classrooms"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "AI-first universities",
+    "permalink": "/docs/future-of-omputer-siene-eution/i-first-universities"
+  },
+  "next": {
+    "title": "Vision for 2030 and beyond",
+    "permalink": "/docs/future-of-omputer-siene-eution/vision-for-2030-n-eyon"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "foundations/computing-systems-overview",
+  "title": "Computing systems overview",
+  "description": "A comprehensive understanding of computer science also requires an overview of computing systems themselves. This includes knowledge of hardware components (CPU, memory, storage, I/O devices) and how they interact. It extends to software layers, from operating systems that manage resources and provide abstractions, to compilers and interpreters that translate human-readable code into machine instructions. Understanding the architecture of distributed systems, cloud computing paradigms, and specialized hardware (like GPUs for AI workloads) becomes increasingly important as we build more complex and powerful applications. This holistic view enables better system design, optimization, and debugging.",
+  "source": "@site/docs/02-foundations/computing-systems-overview.mdx",
+  "sourceDirName": "02-foundations",
+  "slug": "/foundations/computing-systems-overview",
+  "permalink": "/docs/foundations/computing-systems-overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/02-foundations/computing-systems-overview.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Computing systems overview"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Foundations of Computer Science",
+    "permalink": "/docs/foundations/"
+  },
+  "next": {
+    "title": "Core CS concepts",
+    "permalink": "/docs/foundations/core-cs-concepts"
+  }
+}

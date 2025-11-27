@@ -1,0 +1,26 @@
+{
+  "id": "ethis-sfety/is-n-firness",
+  "title": "Bias and fairness",
+  "description": "Hardcoded content for Bias and fairness...",
+  "source": "@site/docs/06-ethis-sfety/is-n-firness.mdx",
+  "sourceDirName": "06-ethis-sfety",
+  "slug": "/ethis-sfety/is-n-firness",
+  "permalink": "/docs/ethis-sfety/is-n-firness",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/06-ethis-sfety/is-n-firness.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Bias and fairness"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Ethical use of AI in schoolwork",
+    "permalink": "/docs/ethis-sfety/ethil-use-of-i-in-shoolwork"
+  },
+  "next": {
+    "title": "Legal concerns",
+    "permalink": "/docs/ethis-sfety/legl-onerns"
+  }
+}

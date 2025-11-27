@@ -1,0 +1,26 @@
+{
+  "id": "ai-changing-learning/personalized-learning-with-ai",
+  "title": "Personalized learning with AI",
+  "description": "One of the most transformative promises of AI in education is personalized learning. Traditional classrooms often struggle to cater to the diverse needs of individual students. AI-powered platforms can dynamically adapt content difficulty, provide targeted exercises, and offer customized feedback based on a student's unique learning style, pace, and prior knowledge. This can manifest in several ways:",
+  "source": "@site/docs/03-ai-changing-learning/personalized-learning-with-ai.mdx",
+  "sourceDirName": "03-ai-changing-learning",
+  "slug": "/ai-changing-learning/personalized-learning-with-ai",
+  "permalink": "/docs/ai-changing-learning/personalized-learning-with-ai",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/03-ai-changing-learning/personalized-learning-with-ai.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Personalized learning with AI"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Limitations & risks",
+    "permalink": "/docs/ai-changing-learning/limitations-risks"
+  },
+  "next": {
+    "title": "Types of AI technologies in learning",
+    "permalink": "/docs/ai-changing-learning/types-of-ai-technologies-in-learning"
+  }
+}

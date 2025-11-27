@@ -1,0 +1,26 @@
+{
+  "id": "tools-tehnologies-for-moern-lerners/rg-systems-for-stuents",
+  "title": "RAG systems for students",
+  "description": "Hardcoded content for RAG systems for students...",
+  "source": "@site/docs/05-tools-tehnologies-for-moern-lerners/rg-systems-for-stuents.mdx",
+  "sourceDirName": "05-tools-tehnologies-for-moern-lerners",
+  "slug": "/tools-tehnologies-for-moern-lerners/rg-systems-for-stuents",
+  "permalink": "/docs/tools-tehnologies-for-moern-lerners/rg-systems-for-stuents",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/05-tools-tehnologies-for-moern-lerners/rg-systems-for-stuents.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "RAG systems for students"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "LLM-powered tools in education",
+    "permalink": "/docs/tools-tehnologies-for-moern-lerners/llm-powere-tools-in-eution"
+  },
+  "next": {
+    "title": "Ethical use of AI in schoolwork",
+    "permalink": "/docs/ethis-sfety/ethil-use-of-i-in-shoolwork"
+  }
+}

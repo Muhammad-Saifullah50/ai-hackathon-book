@@ -1,0 +1,26 @@
+{
+  "id": "ai-tools/human-ai-collaboration-skills",
+  "title": "Human-AI collaboration skills",
+  "description": "As AI becomes more integrated into workflows, the ability to effectively collaborate with intelligent systems is becoming a critical skill. This goes beyond simply using AI tools; it involves understanding when and how to leverage AI's strengths, recognizing its limitations, and integrating its outputs into human decision-making and creative processes. Key aspects include:",
+  "source": "@site/docs/04-ai-tools/human-ai-collaboration-skills.mdx",
+  "sourceDirName": "04-ai-tools",
+  "slug": "/ai-tools/human-ai-collaboration-skills",
+  "permalink": "/docs/ai-tools/human-ai-collaboration-skills",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/04-ai-tools/human-ai-collaboration-skills.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Human-AI collaboration skills"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Data literacy",
+    "permalink": "/docs/ai-tools/data-literacy"
+  },
+  "next": {
+    "title": "Prompt engineering",
+    "permalink": "/docs/ai-tools/prompt-engineering"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "future-careers/ethical-use-of-ai-in-schoolwork",
+  "title": "Ethical use of AI in schoolwork",
+  "description": "The presence of AI tools like generative language models in educational settings presents new ethical dilemmas regarding academic integrity and the very nature of learning.",
+  "source": "@site/docs/07-future-careers/ethical-use-of-ai-in-schoolwork.mdx",
+  "sourceDirName": "07-future-careers",
+  "slug": "/future-careers/ethical-use-of-ai-in-schoolwork",
+  "permalink": "/docs/future-careers/ethical-use-of-ai-in-schoolwork",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/07-future-careers/ethical-use-of-ai-in-schoolwork.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Ethical use of AI in schoolwork"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Data privacy",
+    "permalink": "/docs/future-careers/data-privacy"
+  },
+  "next": {
+    "title": "Legal concerns",
+    "permalink": "/docs/future-careers/legal-concerns"
+  }
+}

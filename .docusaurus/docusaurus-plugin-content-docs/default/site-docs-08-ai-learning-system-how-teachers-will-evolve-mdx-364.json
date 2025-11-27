@@ -1,0 +1,26 @@
+{
+  "id": "ai-learning-system/how-teachers-will-evolve",
+  "title": "How teachers will evolve",
+  "description": "The integration of AI into education will fundamentally transform, rather than diminish, the role of teachers. AI will liberate educators from many administrative and repetitive tasks, allowing them to focus on higher-value activities that require human nuance, empathy, and expertise.",
+  "source": "@site/docs/08-ai-learning-system/how-teachers-will-evolve.mdx",
+  "sourceDirName": "08-ai-learning-system",
+  "slug": "/ai-learning-system/how-teachers-will-evolve",
+  "permalink": "/docs/ai-learning-system/how-teachers-will-evolve",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/08-ai-learning-system/how-teachers-will-evolve.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "How teachers will evolve"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "AI-first universities",
+    "permalink": "/docs/ai-learning-system/ai-first-universities"
+  },
+  "next": {
+    "title": "Next-gen classrooms",
+    "permalink": "/docs/ai-learning-system/next-gen-classrooms"
+  }
+}

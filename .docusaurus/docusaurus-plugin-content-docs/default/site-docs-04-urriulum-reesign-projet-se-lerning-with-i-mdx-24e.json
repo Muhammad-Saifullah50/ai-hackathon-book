@@ -1,0 +1,26 @@
+{
+  "id": "urriulum-reesign/projet-se-lerning-with-i",
+  "title": "Project-based learning with AI",
+  "description": "Hardcoded content for Project-based learning with AI...",
+  "source": "@site/docs/04-urriulum-reesign/projet-se-lerning-with-i.mdx",
+  "sourceDirName": "04-urriulum-reesign",
+  "slug": "/urriulum-reesign/projet-se-lerning-with-i",
+  "permalink": "/docs/urriulum-reesign/projet-se-lerning-with-i",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/04-urriulum-reesign/projet-se-lerning-with-i.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Project-based learning with AI"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Concept of \"Augmented Students\"",
+    "permalink": "/docs/urriulum-reesign/onept-of-ugmente-stuents"
+  },
+  "next": {
+    "title": "Why traditional curriculum fails",
+    "permalink": "/docs/urriulum-reesign/why-tritionl-urriulum-fils"
+  }
+}

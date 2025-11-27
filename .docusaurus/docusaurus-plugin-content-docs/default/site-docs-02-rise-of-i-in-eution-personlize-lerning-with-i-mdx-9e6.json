@@ -1,0 +1,26 @@
+{
+  "id": "rise-of-i-in-eution/personlize-lerning-with-i",
+  "title": "Personalized learning with AI",
+  "description": "Hardcoded content for Personalized learning with AI...",
+  "source": "@site/docs/02-rise-of-i-in-eution/personlize-lerning-with-i.mdx",
+  "sourceDirName": "02-rise-of-i-in-eution",
+  "slug": "/rise-of-i-in-eution/personlize-lerning-with-i",
+  "permalink": "/docs/rise-of-i-in-eution/personlize-lerning-with-i",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/02-rise-of-i-in-eution/personlize-lerning-with-i.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Personalized learning with AI"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Limitations & risks",
+    "permalink": "/docs/rise-of-i-in-eution/limittions-risks"
+  },
+  "next": {
+    "title": "Types of AI technologies in learning",
+    "permalink": "/docs/rise-of-i-in-eution/types-of-i-tehnologies-in-lerning"
+  }
+}

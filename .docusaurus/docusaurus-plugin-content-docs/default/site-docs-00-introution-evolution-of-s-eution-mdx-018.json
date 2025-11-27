@@ -1,0 +1,22 @@
+{
+  "id": "introution/evolution-of-s-eution",
+  "title": "Evolution of CS education",
+  "description": "Hardcoded content for Evolution of CS education...",
+  "source": "@site/docs/00-introution/evolution-of-s-eution.mdx",
+  "sourceDirName": "00-introution",
+  "slug": "/introution/evolution-of-s-eution",
+  "permalink": "/docs/introution/evolution-of-s-eution",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/00-introution/evolution-of-s-eution.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Evolution of CS education"
+  },
+  "sidebar": "tutorialSidebar",
+  "next": {
+    "title": "What AI changed",
+    "permalink": "/docs/introution/wht-i-hnge"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "future-careers/bias-and-fairness",
+  "title": "Bias and fairness",
+  "description": "One of the most pressing ethical concerns in the age of AI is the issue of bias and fairness. AI systems learn from the data they are trained on, and if this data reflects historical or societal biases, the AI will inevitably perpetuate and even amplify these biases.",
+  "source": "@site/docs/07-future-careers/bias-and-fairness.mdx",
+  "sourceDirName": "07-future-careers",
+  "slug": "/future-careers/bias-and-fairness",
+  "permalink": "/docs/future-careers/bias-and-fairness",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/07-future-careers/bias-and-fairness.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Bias and fairness"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Future Careers",
+    "permalink": "/docs/future-careers/"
+  },
+  "next": {
+    "title": "Data privacy",
+    "permalink": "/docs/future-careers/data-privacy"
+  }
+}

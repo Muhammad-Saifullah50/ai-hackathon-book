@@ -1,0 +1,26 @@
+{
+  "id": "ai-learning-system/ai-first-universities",
+  "title": "AI-first universities",
+  "description": "In an AI-first university, AI is not merely a subject taught in a few departments but is deeply integrated into every aspect of the institution's operations, curriculum, and research.",
+  "source": "@site/docs/08-ai-learning-system/ai-first-universities.mdx",
+  "sourceDirName": "08-ai-learning-system",
+  "slug": "/ai-learning-system/ai-first-universities",
+  "permalink": "/docs/ai-learning-system/ai-first-universities",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/08-ai-learning-system/ai-first-universities.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "AI-first universities"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Future of Computer Science Education",
+    "permalink": "/docs/future-cs-education"
+  },
+  "next": {
+    "title": "How teachers will evolve",
+    "permalink": "/docs/ai-learning-system/how-teachers-will-evolve"
+  }
+}

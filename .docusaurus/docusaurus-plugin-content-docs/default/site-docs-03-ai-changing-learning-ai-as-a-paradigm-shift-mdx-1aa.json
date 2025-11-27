@@ -1,0 +1,26 @@
+{
+  "id": "ai-changing-learning/ai-as-a-paradigm-shift",
+  "title": "AI as a paradigm shift",
+  "description": "Artificial Intelligence represents more than just a new set of tools; it signifies a fundamental shift in how we approach problem-solving, information processing, and human-computer interaction. In education, this paradigm shift moves us beyond standardized, one-size-fits-all models towards dynamic, adaptive, and highly individualized learning experiences. AI can analyze vast amounts of data on student performance, identify learning patterns, and even predict areas where students might struggle. This enables proactive interventions and the delivery of content tailored precisely to each learner's needs, pace, and style, fundamentally altering the roles of educators and students alike.",
+  "source": "@site/docs/03-ai-changing-learning/ai-as-a-paradigm-shift.mdx",
+  "sourceDirName": "03-ai-changing-learning",
+  "slug": "/ai-changing-learning/ai-as-a-paradigm-shift",
+  "permalink": "/docs/ai-changing-learning/ai-as-a-paradigm-shift",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/03-ai-changing-learning/ai-as-a-paradigm-shift.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "AI as a paradigm shift"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "AI Changing Learning",
+    "permalink": "/docs/ai-changing-learning/"
+  },
+  "next": {
+    "title": "Limitations & risks",
+    "permalink": "/docs/ai-changing-learning/limitations-risks"
+  }
+}

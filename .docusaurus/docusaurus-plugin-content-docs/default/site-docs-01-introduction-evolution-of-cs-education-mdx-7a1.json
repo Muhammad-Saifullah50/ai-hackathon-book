@@ -1,0 +1,26 @@
+{
+  "id": "introduction/evolution-of-cs-education",
+  "title": "Evolution of CS education",
+  "description": "Computer Science education has seen remarkable transformations since its inception. From early days focused on algorithms and data structures, it expanded to encompass software engineering, cybersecurity, data science, and more. Each wave of technological advancement has forced educators to reconsider curricula and teaching methodologies. The rise of personal computing, the internet, and mobile technology each left their indelible mark, shaping how new generations learn to interact with and build digital systems. AI now presents the next, perhaps most significant, evolutionary leap.",
+  "source": "@site/docs/01-introduction/evolution-of-cs-education.mdx",
+  "sourceDirName": "01-introduction",
+  "slug": "/introduction/evolution-of-cs-education",
+  "permalink": "/docs/introduction/evolution-of-cs-education",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/01-introduction/evolution-of-cs-education.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Evolution of CS education"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Introduction",
+    "permalink": "/docs/introduction/"
+  },
+  "next": {
+    "title": "What AI changed",
+    "permalink": "/docs/introduction/what-ai-changed"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "practical-ai-skills/rag-systems-for-students",
+  "title": "RAG systems for students",
+  "description": "Retrieval-Augmented Generation (RAG) systems represent a significant advancement in how Large Language Models (LLMs) can be used to provide accurate and contextually relevant information. Instead of relying solely on the knowledge encoded during their training, RAG systems can retrieve information from an external, authoritative knowledge base (like a set of lecture notes, textbooks, or research papers) and then use an LLM to generate a response grounded in that retrieved information.",
+  "source": "@site/docs/06-practical-ai-skills/rag-systems-for-students.mdx",
+  "sourceDirName": "06-practical-ai-skills",
+  "slug": "/practical-ai-skills/rag-systems-for-students",
+  "permalink": "/docs/practical-ai-skills/rag-systems-for-students",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/06-practical-ai-skills/rag-systems-for-students.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "RAG systems for students"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "LLM-powered tools in education",
+    "permalink": "/docs/practical-ai-skills/llm-powered-tools-in-education"
+  },
+  "next": {
+    "title": "Future Careers",
+    "permalink": "/docs/category/future-careers"
+  }
+}

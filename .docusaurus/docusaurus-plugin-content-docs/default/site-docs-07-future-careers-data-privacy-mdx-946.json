@@ -1,0 +1,26 @@
+{
+  "id": "future-careers/data-privacy",
+  "title": "Data privacy",
+  "description": "The increasing reliance on AI systems, particularly in sensitive domains like education, raises significant concerns about data privacy. AI models often require vast amounts of personal data for training and operation, including student performance, demographics, learning behaviors, and even biometric data.",
+  "source": "@site/docs/07-future-careers/data-privacy.mdx",
+  "sourceDirName": "07-future-careers",
+  "slug": "/future-careers/data-privacy",
+  "permalink": "/docs/future-careers/data-privacy",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/07-future-careers/data-privacy.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Data privacy"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Bias and fairness",
+    "permalink": "/docs/future-careers/bias-and-fairness"
+  },
+  "next": {
+    "title": "Ethical use of AI in schoolwork",
+    "permalink": "/docs/future-careers/ethical-use-of-ai-in-schoolwork"
+  }
+}

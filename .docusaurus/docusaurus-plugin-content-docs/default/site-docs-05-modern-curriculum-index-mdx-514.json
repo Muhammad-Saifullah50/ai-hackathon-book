@@ -1,0 +1,29 @@
+{
+  "id": "modern-curriculum/index",
+  "title": "Modern Curriculum",
+  "description": "The advent of Artificial Intelligence challenges the very foundations of traditional educational curricula. What worked in an era of rote memorization and manual calculation may no longer be sufficient for a world where AI can perform many of those tasks with unparalleled speed and accuracy. This chapter explores the urgent need for curriculum redesign, focusing on how educational programs must adapt to prepare students not just for current technological landscapes, but for future ones shaped by AI. We will delve into strategies for integrating AI tools into coursework, fostering project-based learning, and embracing the concept of the \"Augmented Student.\"",
+  "source": "@site/docs/05-modern-curriculum/index.mdx",
+  "sourceDirName": "05-modern-curriculum",
+  "slug": "/modern-curriculum/",
+  "permalink": "/docs/modern-curriculum/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/05-modern-curriculum/index.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5,
+    "sidebar_label": "Modern Curriculum",
+    "title": "Modern Curriculum"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Modern Curriculum",
+    "permalink": "/docs/category/modern-curriculum"
+  },
+  "next": {
+    "title": "Concept of \"Augmented Students\"",
+    "permalink": "/docs/modern-curriculum/concept-of-augmented-students"
+  }
+}

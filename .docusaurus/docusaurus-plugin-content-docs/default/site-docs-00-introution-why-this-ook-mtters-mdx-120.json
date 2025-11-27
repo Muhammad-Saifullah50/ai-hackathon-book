@@ -1,0 +1,26 @@
+{
+  "id": "introution/why-this-ook-mtters",
+  "title": "Why this book matters",
+  "description": "Hardcoded content for Why this book matters...",
+  "source": "@site/docs/00-introution/why-this-ook-mtters.mdx",
+  "sourceDirName": "00-introution",
+  "slug": "/introution/why-this-ook-mtters",
+  "permalink": "/docs/introution/why-this-ook-mtters",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/00-introution/why-this-ook-mtters.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Why this book matters"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "What AI changed",
+    "permalink": "/docs/introution/wht-i-hnge"
+  },
+  "next": {
+    "title": "Historical evolution",
+    "permalink": "/docs/fountions-of-omputer-siene/historil-evolution"
+  }
+}

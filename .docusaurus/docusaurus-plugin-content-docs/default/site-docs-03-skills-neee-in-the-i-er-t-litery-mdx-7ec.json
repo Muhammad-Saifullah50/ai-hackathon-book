@@ -1,0 +1,26 @@
+{
+  "id": "skills-neee-in-the-i-er/t-litery",
+  "title": "Data literacy",
+  "description": "Hardcoded content for Data literacy...",
+  "source": "@site/docs/03-skills-neee-in-the-i-er/t-litery.mdx",
+  "sourceDirName": "03-skills-neee-in-the-i-er",
+  "slug": "/skills-neee-in-the-i-er/t-litery",
+  "permalink": "/docs/skills-neee-in-the-i-er/t-litery",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/03-skills-neee-in-the-i-er/t-litery.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Data literacy"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Prompt engineering",
+    "permalink": "/docs/skills-neee-in-the-i-er/prompt-engineering"
+  },
+  "next": {
+    "title": "AI Tools",
+    "permalink": "/docs/category/ai-tools"
+  }
+}

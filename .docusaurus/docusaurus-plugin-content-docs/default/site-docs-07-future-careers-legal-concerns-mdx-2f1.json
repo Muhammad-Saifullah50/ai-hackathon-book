@@ -1,0 +1,26 @@
+{
+  "id": "future-careers/legal-concerns",
+  "title": "Legal concerns",
+  "description": "The rapid evolution of AI technology has outpaced the development of comprehensive legal frameworks, leading to a complex landscape of legal concerns.",
+  "source": "@site/docs/07-future-careers/legal-concerns.mdx",
+  "sourceDirName": "07-future-careers",
+  "slug": "/future-careers/legal-concerns",
+  "permalink": "/docs/future-careers/legal-concerns",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/07-future-careers/legal-concerns.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Legal concerns"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Ethical use of AI in schoolwork",
+    "permalink": "/docs/future-careers/ethical-use-of-ai-in-schoolwork"
+  },
+  "next": {
+    "title": "AI Learning System",
+    "permalink": "/docs/category/ai-learning-system"
+  }
+}

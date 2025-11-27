@@ -1,0 +1,29 @@
+{
+  "id": "foundations/index",
+  "title": "Foundations of Computer Science",
+  "description": "The journey into computer science begins with a solid understanding of its foundational principles. This chapter revisits the core concepts that underpin all computational endeavors, from the earliest mechanical calculators to the most advanced quantum computers. While the tools and applications of computer science are constantly evolving, these fundamental ideas remain timeless, providing the bedrock upon which all innovation is built. In the age of AI, a strong grasp of these foundations is even more critical, allowing us to not only utilize powerful AI tools but also to understand their inner workings, critically evaluate their outputs, and contribute to their responsible development.",
+  "source": "@site/docs/02-foundations/index.mdx",
+  "sourceDirName": "02-foundations",
+  "slug": "/foundations/",
+  "permalink": "/docs/foundations/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/02-foundations/index.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "sidebar_label": "Foundations of Computer Science",
+    "title": "Foundations of Computer Science"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Foundations of Computer Science",
+    "permalink": "/docs/category/foundations-of-computer-science"
+  },
+  "next": {
+    "title": "Computing systems overview",
+    "permalink": "/docs/foundations/computing-systems-overview"
+  }
+}

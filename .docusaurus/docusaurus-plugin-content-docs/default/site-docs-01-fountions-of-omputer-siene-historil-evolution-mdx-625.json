@@ -1,0 +1,26 @@
+{
+  "id": "fountions-of-omputer-siene/historil-evolution",
+  "title": "Historical evolution",
+  "description": "Hardcoded content for Historical evolution...",
+  "source": "@site/docs/01-fountions-of-omputer-siene/historil-evolution.mdx",
+  "sourceDirName": "01-fountions-of-omputer-siene",
+  "slug": "/fountions-of-omputer-siene/historil-evolution",
+  "permalink": "/docs/fountions-of-omputer-siene/historil-evolution",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/01-fountions-of-omputer-siene/historil-evolution.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Historical evolution"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Why this book matters",
+    "permalink": "/docs/introution/why-this-ook-mtters"
+  },
+  "next": {
+    "title": "Computing systems overview",
+    "permalink": "/docs/fountions-of-omputer-siene/omputing-systems-overview"
+  }
+}

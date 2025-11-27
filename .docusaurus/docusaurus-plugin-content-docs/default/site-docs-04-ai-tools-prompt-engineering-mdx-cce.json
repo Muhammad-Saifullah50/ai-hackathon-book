@@ -1,0 +1,26 @@
+{
+  "id": "ai-tools/prompt-engineering",
+  "title": "Prompt engineering",
+  "description": "With the rise of large language models (LLMs) and generative AI, prompt engineering has emerged as a vital new skill. Prompt engineering is the art and science of crafting effective inputs (prompts) to guide an AI model to produce desired outputs. This involves:",
+  "source": "@site/docs/04-ai-tools/prompt-engineering.mdx",
+  "sourceDirName": "04-ai-tools",
+  "slug": "/ai-tools/prompt-engineering",
+  "permalink": "/docs/ai-tools/prompt-engineering",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/04-ai-tools/prompt-engineering.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Prompt engineering"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Human-AI collaboration skills",
+    "permalink": "/docs/ai-tools/human-ai-collaboration-skills"
+  },
+  "next": {
+    "title": "Modern Curriculum",
+    "permalink": "/docs/category/modern-curriculum"
+  }
+}

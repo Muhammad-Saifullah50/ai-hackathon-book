@@ -1,0 +1,253 @@
+{
+  "/__docusaurus/debug-5ff": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/config-5ba": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/content-a2b": {
+    "__comp": "__comp---theme-debug-contentba-8-ce7",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    },
+    "__props": "__props---docusaurus-debug-content-3-c-0-be2"
+  },
+  "/__docusaurus/debug/globalData-c3c": {
+    "__comp": "__comp---theme-debug-global-dataede-0fa",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/metadata-156": {
+    "__comp": "__comp---theme-debug-site-metadata-68-e-3d4",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/registry-88c": {
+    "__comp": "__comp---theme-debug-registry-679-501",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/routes-000": {
+    "__comp": "__comp---theme-debug-routes-946-699",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/docs-91e": {
+    "__comp": "__comp---theme-docs-root-5-e-9-0b6",
+    "__context": {
+      "plugin": "plugin---docsaba-d7c"
+    }
+  },
+  "/docs-c29": {
+    "__comp": "__comp---theme-doc-version-roota-7-b-5de",
+    "__props": "__props---docs-005-788"
+  },
+  "/docs-cb4": {
+    "__comp": "__comp---theme-doc-roota-94-67a"
+  },
+  "/docs/ai-changing-learning/-74c": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-ai-changing-learningb-2-c-c07"
+  },
+  "/docs/ai-changing-learning/ai-as-a-paradigm-shift-ec7": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-ai-changing-learning-ai-as-a-paradigm-shift-1-aa-66f"
+  },
+  "/docs/ai-changing-learning/limitations-risks-368": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-ai-changing-learning-limitations-risks-580-4db"
+  },
+  "/docs/ai-changing-learning/personalized-learning-with-ai-b53": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-ai-changing-learning-personalized-learning-with-aif-3-d-106"
+  },
+  "/docs/ai-changing-learning/types-of-ai-technologies-in-learning-f4a": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-ai-changing-learning-types-of-ai-technologies-in-learningb-05-ec4"
+  },
+  "/docs/ai-learning-system/ai-first-universities-e82": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-ai-learning-system-ai-first-universities-1-e-6-3e1"
+  },
+  "/docs/ai-learning-system/how-teachers-will-evolve-453": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-ai-learning-system-how-teachers-will-evolve-364-967"
+  },
+  "/docs/ai-learning-system/next-gen-classrooms-a85": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-ai-learning-system-next-gen-classrooms-5-d-0-2f5"
+  },
+  "/docs/ai-learning-system/vision-for-2030-and-beyond-de3": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-ai-learning-system-vision-for-2030-and-beyond-14-e-b77"
+  },
+  "/docs/ai-tools/-dc8": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-ai-tools-2-e-2-fe4"
+  },
+  "/docs/ai-tools/computational-thinking-338": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-ai-tools-computational-thinking-0-ee-ab8"
+  },
+  "/docs/ai-tools/data-literacy-6cf": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-ai-tools-data-literacy-5-c-0-d02"
+  },
+  "/docs/ai-tools/human-ai-collaboration-skills-f1f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-ai-tools-human-ai-collaboration-skills-38-f-941"
+  },
+  "/docs/ai-tools/prompt-engineering-bc8": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-ai-tools-prompt-engineeringcce-438"
+  },
+  "/docs/category/ai-changing-learning-fb8": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-category-ai-changing-learningd-5-b-b4d"
+  },
+  "/docs/category/ai-learning-system-5ec": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-category-ai-learning-system-917-517"
+  },
+  "/docs/category/ai-tools-54d": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-category-ai-tools-70-b-a46"
+  },
+  "/docs/category/foundations-of-computer-science-ac1": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-category-foundations-of-computer-sciencee-14-7fa"
+  },
+  "/docs/category/future-careers-2eb": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-category-future-careers-650-f5e"
+  },
+  "/docs/category/introduction-f51": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-category-introduction-73-c-74a"
+  },
+  "/docs/category/modern-curriculum-434": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-category-modern-curriculum-18-a-e93"
+  },
+  "/docs/category/practical-ai-skills-fd2": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-category-practical-ai-skills-7-b-1-dac"
+  },
+  "/docs/foundations/-806": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-foundations-3-ef-f48"
+  },
+  "/docs/foundations/computing-systems-overview-5e0": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-foundations-computing-systems-overview-61-d-b96"
+  },
+  "/docs/foundations/core-cs-concepts-04f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-foundations-core-cs-concepts-095-f33"
+  },
+  "/docs/foundations/historical-evolution-081": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-foundations-historical-evolution-36-c-634"
+  },
+  "/docs/foundations/problem-solving-mindset-e22": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-foundations-problem-solving-mindset-771-b33"
+  },
+  "/docs/future-careers/-0ab": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-future-careers-215-33a"
+  },
+  "/docs/future-careers/bias-and-fairness-f55": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-future-careers-bias-and-fairnesse-93-bec"
+  },
+  "/docs/future-careers/data-privacy-868": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-future-careers-data-privacy-946-604"
+  },
+  "/docs/future-careers/ethical-use-of-ai-in-schoolwork-fe2": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-future-careers-ethical-use-of-ai-in-schoolworkc-63-afa"
+  },
+  "/docs/future-careers/legal-concerns-47c": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-future-careers-legal-concerns-2-f-1-314"
+  },
+  "/docs/future-cs-education-ccf": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-future-cs-education-7-a-3-1b4"
+  },
+  "/docs/introduction/-461": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-359-ed4"
+  },
+  "/docs/introduction/evolution-of-cs-education-7ef": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-introduction-evolution-of-cs-education-7-a-1-49d"
+  },
+  "/docs/introduction/what-ai-changed-cad": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-introduction-what-ai-changed-6-c-3-51e"
+  },
+  "/docs/introduction/why-this-book-matters-6ae": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-introduction-why-this-book-matters-7-e-6-595"
+  },
+  "/docs/modern-curriculum/-bd0": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-modern-curriculum-514-ea6"
+  },
+  "/docs/modern-curriculum/concept-of-augmented-students-eef": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-modern-curriculum-concept-of-augmented-studentsc-2-d-f7c"
+  },
+  "/docs/modern-curriculum/integrating-ai-tools-into-coursework-d24": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-modern-curriculum-integrating-ai-tools-into-courseworkdb-9-c1a"
+  },
+  "/docs/modern-curriculum/project-based-learning-with-ai-056": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-modern-curriculum-project-based-learning-with-ai-0-e-5-c13"
+  },
+  "/docs/modern-curriculum/why-traditional-curriculum-fails-460": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-modern-curriculum-why-traditional-curriculum-fails-5-e-5-5ff"
+  },
+  "/docs/practical-ai-skills/-2c8": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-practical-ai-skillsc-4-b-579"
+  },
+  "/docs/practical-ai-skills/how-to-build-an-ai-study-companion-1d7": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-practical-ai-skills-how-to-build-an-ai-study-companion-602-785"
+  },
+  "/docs/practical-ai-skills/ides-cloud-tools-code-assistants-58e": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-practical-ai-skills-ides-cloud-tools-code-assistantsd-40-878"
+  },
+  "/docs/practical-ai-skills/llm-powered-tools-in-education-725": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-practical-ai-skills-llm-powered-tools-in-education-360-c2a"
+  },
+  "/docs/practical-ai-skills/rag-systems-for-students-1dd": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-practical-ai-skills-rag-systems-for-studentsf-24-1cb"
+  },
+  "/-2e1": {
+    "__comp": "__comp---site-src-pages-index-jsc-4-f-f99",
+    "__context": {
+      "plugin": "plugin---a-74-9d6"
+    },
+    "config": "config---5-e-9-4f3"
+  }
+}

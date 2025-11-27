@@ -1,0 +1,22 @@
+{
+  "id": "ai-learning-system/vision-for-2030-and-beyond",
+  "title": "Vision for 2030 and beyond",
+  "description": "Looking towards 2030 and beyond, the vision for computer science education is one of seamless integration with AI, creating a dynamic, personalized, and globally connected learning ecosystem.",
+  "source": "@site/docs/08-ai-learning-system/vision-for-2030-and-beyond.mdx",
+  "sourceDirName": "08-ai-learning-system",
+  "slug": "/ai-learning-system/vision-for-2030-and-beyond",
+  "permalink": "/docs/ai-learning-system/vision-for-2030-and-beyond",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/08-ai-learning-system/vision-for-2030-and-beyond.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Vision for 2030 and beyond"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Next-gen classrooms",
+    "permalink": "/docs/ai-learning-system/next-gen-classrooms"
+  }
+}

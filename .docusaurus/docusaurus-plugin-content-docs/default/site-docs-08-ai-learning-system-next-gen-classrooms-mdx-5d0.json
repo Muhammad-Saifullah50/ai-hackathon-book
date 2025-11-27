@@ -1,0 +1,26 @@
+{
+  "id": "ai-learning-system/next-gen-classrooms",
+  "title": "Next-gen classrooms",
+  "description": "The classrooms of the future, powered by AI, will be dynamic, interactive, and highly responsive to individual student needs, moving beyond the traditional one-to-many lecture model.",
+  "source": "@site/docs/08-ai-learning-system/next-gen-classrooms.mdx",
+  "sourceDirName": "08-ai-learning-system",
+  "slug": "/ai-learning-system/next-gen-classrooms",
+  "permalink": "/docs/ai-learning-system/next-gen-classrooms",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/08-ai-learning-system/next-gen-classrooms.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Next-gen classrooms"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "How teachers will evolve",
+    "permalink": "/docs/ai-learning-system/how-teachers-will-evolve"
+  },
+  "next": {
+    "title": "Vision for 2030 and beyond",
+    "permalink": "/docs/ai-learning-system/vision-for-2030-and-beyond"
+  }
+}

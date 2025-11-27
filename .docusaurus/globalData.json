@@ -1,0 +1,263 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "1.0.0",
+          "isLast": true,
+          "path": "/docs",
+          "mainDocId": "introduction/index",
+          "docs": [
+            {
+              "id": "ai-changing-learning/ai-as-a-paradigm-shift",
+              "path": "/docs/ai-changing-learning/ai-as-a-paradigm-shift",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "ai-changing-learning/index",
+              "path": "/docs/ai-changing-learning/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "ai-changing-learning/limitations-risks",
+              "path": "/docs/ai-changing-learning/limitations-risks",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "ai-changing-learning/personalized-learning-with-ai",
+              "path": "/docs/ai-changing-learning/personalized-learning-with-ai",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "ai-changing-learning/types-of-ai-technologies-in-learning",
+              "path": "/docs/ai-changing-learning/types-of-ai-technologies-in-learning",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "ai-learning-system/ai-first-universities",
+              "path": "/docs/ai-learning-system/ai-first-universities",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "ai-learning-system/how-teachers-will-evolve",
+              "path": "/docs/ai-learning-system/how-teachers-will-evolve",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "ai-learning-system/index",
+              "path": "/docs/future-cs-education",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "ai-learning-system/next-gen-classrooms",
+              "path": "/docs/ai-learning-system/next-gen-classrooms",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "ai-learning-system/vision-for-2030-and-beyond",
+              "path": "/docs/ai-learning-system/vision-for-2030-and-beyond",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "ai-tools/computational-thinking",
+              "path": "/docs/ai-tools/computational-thinking",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "ai-tools/data-literacy",
+              "path": "/docs/ai-tools/data-literacy",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "ai-tools/human-ai-collaboration-skills",
+              "path": "/docs/ai-tools/human-ai-collaboration-skills",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "ai-tools/index",
+              "path": "/docs/ai-tools/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "ai-tools/prompt-engineering",
+              "path": "/docs/ai-tools/prompt-engineering",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "foundations/computing-systems-overview",
+              "path": "/docs/foundations/computing-systems-overview",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "foundations/core-cs-concepts",
+              "path": "/docs/foundations/core-cs-concepts",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "foundations/historical-evolution",
+              "path": "/docs/foundations/historical-evolution",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "foundations/index",
+              "path": "/docs/foundations/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "foundations/problem-solving-mindset",
+              "path": "/docs/foundations/problem-solving-mindset",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "future-careers/bias-and-fairness",
+              "path": "/docs/future-careers/bias-and-fairness",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "future-careers/data-privacy",
+              "path": "/docs/future-careers/data-privacy",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "future-careers/ethical-use-of-ai-in-schoolwork",
+              "path": "/docs/future-careers/ethical-use-of-ai-in-schoolwork",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "future-careers/index",
+              "path": "/docs/future-careers/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "future-careers/legal-concerns",
+              "path": "/docs/future-careers/legal-concerns",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "introduction/evolution-of-cs-education",
+              "path": "/docs/introduction/evolution-of-cs-education",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "introduction/index",
+              "path": "/docs/introduction/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "introduction/what-ai-changed",
+              "path": "/docs/introduction/what-ai-changed",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "introduction/why-this-book-matters",
+              "path": "/docs/introduction/why-this-book-matters",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modern-curriculum/concept-of-augmented-students",
+              "path": "/docs/modern-curriculum/concept-of-augmented-students",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modern-curriculum/index",
+              "path": "/docs/modern-curriculum/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modern-curriculum/integrating-ai-tools-into-coursework",
+              "path": "/docs/modern-curriculum/integrating-ai-tools-into-coursework",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modern-curriculum/project-based-learning-with-ai",
+              "path": "/docs/modern-curriculum/project-based-learning-with-ai",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modern-curriculum/why-traditional-curriculum-fails",
+              "path": "/docs/modern-curriculum/why-traditional-curriculum-fails",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "practical-ai-skills/how-to-build-an-ai-study-companion",
+              "path": "/docs/practical-ai-skills/how-to-build-an-ai-study-companion",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "practical-ai-skills/ides-cloud-tools-code-assistants",
+              "path": "/docs/practical-ai-skills/ides-cloud-tools-code-assistants",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "practical-ai-skills/index",
+              "path": "/docs/practical-ai-skills/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "practical-ai-skills/llm-powered-tools-in-education",
+              "path": "/docs/practical-ai-skills/llm-powered-tools-in-education",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "practical-ai-skills/rag-systems-for-students",
+              "path": "/docs/practical-ai-skills/rag-systems-for-students",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/introduction",
+              "path": "/docs/category/introduction",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/foundations-of-computer-science",
+              "path": "/docs/category/foundations-of-computer-science",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/ai-changing-learning",
+              "path": "/docs/category/ai-changing-learning",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/ai-tools",
+              "path": "/docs/category/ai-tools",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/modern-curriculum",
+              "path": "/docs/category/modern-curriculum",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/practical-ai-skills",
+              "path": "/docs/category/practical-ai-skills",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/future-careers",
+              "path": "/docs/category/future-careers",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/ai-learning-system",
+              "path": "/docs/category/ai-learning-system",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/docs/category/introduction",
+                "label": "Introduction"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

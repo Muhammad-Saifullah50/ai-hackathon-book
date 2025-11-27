@@ -1,0 +1,26 @@
+{
+  "id": "ai-changing-learning/types-of-ai-technologies-in-learning",
+  "title": "Types of AI technologies in learning",
+  "description": "The application of AI in education is diverse, leveraging various subfields of Artificial Intelligence.",
+  "source": "@site/docs/03-ai-changing-learning/types-of-ai-technologies-in-learning.mdx",
+  "sourceDirName": "03-ai-changing-learning",
+  "slug": "/ai-changing-learning/types-of-ai-technologies-in-learning",
+  "permalink": "/docs/ai-changing-learning/types-of-ai-technologies-in-learning",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/03-ai-changing-learning/types-of-ai-technologies-in-learning.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Types of AI technologies in learning"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Personalized learning with AI",
+    "permalink": "/docs/ai-changing-learning/personalized-learning-with-ai"
+  },
+  "next": {
+    "title": "AI Tools",
+    "permalink": "/docs/category/ai-tools"
+  }
+}

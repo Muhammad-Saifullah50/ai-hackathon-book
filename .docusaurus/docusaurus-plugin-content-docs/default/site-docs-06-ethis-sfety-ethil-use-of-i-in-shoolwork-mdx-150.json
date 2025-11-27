@@ -1,0 +1,26 @@
+{
+  "id": "ethis-sfety/ethil-use-of-i-in-shoolwork",
+  "title": "Ethical use of AI in schoolwork",
+  "description": "Hardcoded content for Ethical use of AI in schoolwork...",
+  "source": "@site/docs/06-ethis-sfety/ethil-use-of-i-in-shoolwork.mdx",
+  "sourceDirName": "06-ethis-sfety",
+  "slug": "/ethis-sfety/ethil-use-of-i-in-shoolwork",
+  "permalink": "/docs/ethis-sfety/ethil-use-of-i-in-shoolwork",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/06-ethis-sfety/ethil-use-of-i-in-shoolwork.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Ethical use of AI in schoolwork"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "RAG systems for students",
+    "permalink": "/docs/tools-tehnologies-for-moern-lerners/rg-systems-for-stuents"
+  },
+  "next": {
+    "title": "Bias and fairness",
+    "permalink": "/docs/ethis-sfety/is-n-firness"
+  }
+}

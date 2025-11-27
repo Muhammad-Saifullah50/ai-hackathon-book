@@ -1,0 +1,26 @@
+{
+  "id": "tools-tehnologies-for-moern-lerners/ies-lou-tools-oe-ssistnts",
+  "title": "IDEs, Cloud Tools, Code Assistants",
+  "description": "Hardcoded content for IDEs, Cloud Tools, Code Assistants...",
+  "source": "@site/docs/05-tools-tehnologies-for-moern-lerners/ies-lou-tools-oe-ssistnts.mdx",
+  "sourceDirName": "05-tools-tehnologies-for-moern-lerners",
+  "slug": "/tools-tehnologies-for-moern-lerners/ies-lou-tools-oe-ssistnts",
+  "permalink": "/docs/tools-tehnologies-for-moern-lerners/ies-lou-tools-oe-ssistnts",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/05-tools-tehnologies-for-moern-lerners/ies-lou-tools-oe-ssistnts.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "IDEs, Cloud Tools, Code Assistants"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "How to build an AI study companion",
+    "permalink": "/docs/tools-tehnologies-for-moern-lerners/how-to-uil-n-i-stuy-ompnion"
+  },
+  "next": {
+    "title": "LLM-powered tools in education",
+    "permalink": "/docs/tools-tehnologies-for-moern-lerners/llm-powere-tools-in-eution"
+  }
+}

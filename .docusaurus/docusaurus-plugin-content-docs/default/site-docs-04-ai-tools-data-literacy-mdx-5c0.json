@@ -1,0 +1,26 @@
+{
+  "id": "ai-tools/data-literacy",
+  "title": "Data literacy",
+  "description": "In an AI-driven world, data is the new currency, and data literacy has become an indispensable skill. Data literacy involves the ability to read, work with, analyze, and argue with data. This includes:",
+  "source": "@site/docs/04-ai-tools/data-literacy.mdx",
+  "sourceDirName": "04-ai-tools",
+  "slug": "/ai-tools/data-literacy",
+  "permalink": "/docs/ai-tools/data-literacy",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/04-ai-tools/data-literacy.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Data literacy"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Computational thinking",
+    "permalink": "/docs/ai-tools/computational-thinking"
+  },
+  "next": {
+    "title": "Human-AI collaboration skills",
+    "permalink": "/docs/ai-tools/human-ai-collaboration-skills"
+  }
+}

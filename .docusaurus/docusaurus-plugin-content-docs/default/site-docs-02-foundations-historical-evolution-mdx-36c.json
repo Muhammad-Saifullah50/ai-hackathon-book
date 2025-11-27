@@ -1,0 +1,26 @@
+{
+  "id": "foundations/historical-evolution",
+  "title": "Historical evolution",
+  "description": "The story of computer science is a fascinating journey through human ingenuity, stretching back far beyond the advent of electronic computers. Early civilizations developed rudimentary calculating devices like the abacus. Visionaries like Charles Babbage and Ada Lovelace laid theoretical groundwork in the 19th century with their designs for the Analytical Engine. The 20th century saw rapid acceleration, from Alan Turing's conceptualization of the universal machine to the development of the ENIAC, the first electronic general-purpose computer. This evolution highlights a continuous quest to automate computation and solve increasingly complex problems, setting the stage for today's AI revolution.",
+  "source": "@site/docs/02-foundations/historical-evolution.mdx",
+  "sourceDirName": "02-foundations",
+  "slug": "/foundations/historical-evolution",
+  "permalink": "/docs/foundations/historical-evolution",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/02-foundations/historical-evolution.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Historical evolution"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Core CS concepts",
+    "permalink": "/docs/foundations/core-cs-concepts"
+  },
+  "next": {
+    "title": "Problem-solving mindset",
+    "permalink": "/docs/foundations/problem-solving-mindset"
+  }
+}

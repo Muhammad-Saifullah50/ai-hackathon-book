@@ -1,0 +1,26 @@
+{
+  "id": "practical-ai-skills/how-to-build-an-ai-study-companion",
+  "title": "How to build an AI study companion",
+  "description": "Empowering students to build their own AI tools is a pinnacle of practical AI skills. A personalized AI study companion can be a powerful learning aid, demonstrating a practical application of many concepts learned. Here’s a conceptual overview of how one might approach building such a companion, even with limited programming knowledge:",
+  "source": "@site/docs/06-practical-ai-skills/how-to-build-an-ai-study-companion.mdx",
+  "sourceDirName": "06-practical-ai-skills",
+  "slug": "/practical-ai-skills/how-to-build-an-ai-study-companion",
+  "permalink": "/docs/practical-ai-skills/how-to-build-an-ai-study-companion",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/06-practical-ai-skills/how-to-build-an-ai-study-companion.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "How to build an AI study companion"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Practical AI Skills",
+    "permalink": "/docs/practical-ai-skills/"
+  },
+  "next": {
+    "title": "IDEs, Cloud Tools, Code Assistants",
+    "permalink": "/docs/practical-ai-skills/ides-cloud-tools-code-assistants"
+  }
+}

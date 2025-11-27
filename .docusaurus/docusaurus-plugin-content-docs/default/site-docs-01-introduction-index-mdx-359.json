@@ -1,0 +1,29 @@
+{
+  "id": "introduction/index",
+  "title": "Introduction",
+  "description": "Welcome to \"Computer Science Education in the Era of AI,\" a comprehensive guide exploring the transformative impact of Artificial Intelligence on how we learn, teach, and practice computer science. This book is crafted for educators, students, and anyone passionate about the future of technology and its role in shaping the next generation of innovators.",
+  "source": "@site/docs/01-introduction/index.mdx",
+  "sourceDirName": "01-introduction",
+  "slug": "/introduction/",
+  "permalink": "/docs/introduction/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/01-introduction/index.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "sidebar_label": "Introduction",
+    "title": "Introduction"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Introduction",
+    "permalink": "/docs/category/introduction"
+  },
+  "next": {
+    "title": "Evolution of CS education",
+    "permalink": "/docs/introduction/evolution-of-cs-education"
+  }
+}

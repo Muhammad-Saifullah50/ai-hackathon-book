@@ -1,0 +1,26 @@
+{
+  "id": "fountions-of-omputer-siene/ore-s-onepts",
+  "title": "Core CS concepts",
+  "description": "Hardcoded content for Core CS concepts...",
+  "source": "@site/docs/01-fountions-of-omputer-siene/ore-s-onepts.mdx",
+  "sourceDirName": "01-fountions-of-omputer-siene",
+  "slug": "/fountions-of-omputer-siene/ore-s-onepts",
+  "permalink": "/docs/fountions-of-omputer-siene/ore-s-onepts",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/01-fountions-of-omputer-siene/ore-s-onepts.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Core CS concepts"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Computing systems overview",
+    "permalink": "/docs/fountions-of-omputer-siene/omputing-systems-overview"
+  },
+  "next": {
+    "title": "Problem-solving mindset",
+    "permalink": "/docs/fountions-of-omputer-siene/prolem-solving-minset"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "modern-curriculum/project-based-learning-with-ai",
+  "title": "Project-based learning with AI",
+  "description": "Project-based learning (PBL) offers an ideal framework for integrating AI meaningfully into the curriculum. PBL emphasizes hands-on, real-world challenges that require students to collaborate, research, problem-solve, and create. When augmented with AI, PBL can reach new levels of sophistication and impact:",
+  "source": "@site/docs/05-modern-curriculum/project-based-learning-with-ai.mdx",
+  "sourceDirName": "05-modern-curriculum",
+  "slug": "/modern-curriculum/project-based-learning-with-ai",
+  "permalink": "/docs/modern-curriculum/project-based-learning-with-ai",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/05-modern-curriculum/project-based-learning-with-ai.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Project-based learning with AI"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Integrating AI tools into coursework",
+    "permalink": "/docs/modern-curriculum/integrating-ai-tools-into-coursework"
+  },
+  "next": {
+    "title": "Why traditional curriculum fails",
+    "permalink": "/docs/modern-curriculum/why-traditional-curriculum-fails"
+  }
+}

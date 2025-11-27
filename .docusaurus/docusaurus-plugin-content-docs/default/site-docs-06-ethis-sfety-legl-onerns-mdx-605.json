@@ -1,0 +1,26 @@
+{
+  "id": "ethis-sfety/legl-onerns",
+  "title": "Legal concerns",
+  "description": "Hardcoded content for Legal concerns...",
+  "source": "@site/docs/06-ethis-sfety/legl-onerns.mdx",
+  "sourceDirName": "06-ethis-sfety",
+  "slug": "/ethis-sfety/legl-onerns",
+  "permalink": "/docs/ethis-sfety/legl-onerns",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/06-ethis-sfety/legl-onerns.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Legal concerns"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Bias and fairness",
+    "permalink": "/docs/ethis-sfety/is-n-firness"
+  },
+  "next": {
+    "title": "Data privacy",
+    "permalink": "/docs/ethis-sfety/t-privy"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "practical-ai-skills/index",
+  "title": "Practical AI Skills",
+  "description": "In an educational landscape rapidly reshaped by Artificial Intelligence, possessing practical AI skills is no longer optional but essential. This chapter moves beyond theoretical discussions to explore the concrete tools and technologies that modern learners must engage with. From advanced integrated development environments (IDEs) to cloud-based AI services and sophisticated Retrieval-Augmented Generation (RAG) systems, we delve into how these technologies are empowering students and how proficiency in their use can significantly enhance learning, research, and project development. This is about equipping learners with a hands-on understanding of the AI ecosystem.",
+  "source": "@site/docs/06-practical-ai-skills/index.mdx",
+  "sourceDirName": "06-practical-ai-skills",
+  "slug": "/practical-ai-skills/",
+  "permalink": "/docs/practical-ai-skills/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/06-practical-ai-skills/index.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 6,
+  "frontMatter": {
+    "sidebar_position": 6,
+    "sidebar_label": "Practical AI Skills",
+    "title": "Practical AI Skills"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Practical AI Skills",
+    "permalink": "/docs/category/practical-ai-skills"
+  },
+  "next": {
+    "title": "How to build an AI study companion",
+    "permalink": "/docs/practical-ai-skills/how-to-build-an-ai-study-companion"
+  }
+}

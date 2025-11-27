@@ -1,0 +1,26 @@
+{
+  "id": "future-of-omputer-siene-eution/how-tehers-will-evolve",
+  "title": "How teachers will evolve",
+  "description": "Hardcoded content for How teachers will evolve...",
+  "source": "@site/docs/07-future-of-omputer-siene-eution/how-tehers-will-evolve.mdx",
+  "sourceDirName": "07-future-of-omputer-siene-eution",
+  "slug": "/future-of-omputer-siene-eution/how-tehers-will-evolve",
+  "permalink": "/docs/future-of-omputer-siene-eution/how-tehers-will-evolve",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/07-future-of-omputer-siene-eution/how-tehers-will-evolve.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "How teachers will evolve"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Legal concerns",
+    "permalink": "/docs/future-careers/legal-concerns"
+  },
+  "next": {
+    "title": "AI-first universities",
+    "permalink": "/docs/future-of-omputer-siene-eution/i-first-universities"
+  }
+}

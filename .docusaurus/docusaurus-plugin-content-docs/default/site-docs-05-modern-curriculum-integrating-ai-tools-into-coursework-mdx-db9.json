@@ -1,0 +1,26 @@
+{
+  "id": "modern-curriculum/integrating-ai-tools-into-coursework",
+  "title": "Integrating AI tools into coursework",
+  "description": "Instead of viewing AI tools as a threat to traditional learning, educators can embrace them as powerful partners in the learning process. Integration means teaching students not just about AI, but also with AI.",
+  "source": "@site/docs/05-modern-curriculum/integrating-ai-tools-into-coursework.mdx",
+  "sourceDirName": "05-modern-curriculum",
+  "slug": "/modern-curriculum/integrating-ai-tools-into-coursework",
+  "permalink": "/docs/modern-curriculum/integrating-ai-tools-into-coursework",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/05-modern-curriculum/integrating-ai-tools-into-coursework.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Integrating AI tools into coursework"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Concept of \"Augmented Students\"",
+    "permalink": "/docs/modern-curriculum/concept-of-augmented-students"
+  },
+  "next": {
+    "title": "Project-based learning with AI",
+    "permalink": "/docs/modern-curriculum/project-based-learning-with-ai"
+  }
+}

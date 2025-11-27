@@ -1,0 +1,26 @@
+{
+  "id": "modern-curriculum/concept-of-augmented-students",
+  "title": "Concept of \"Augmented Students\"",
+  "description": "The integration of AI into education is giving rise to the concept of the \"Augmented Student.\" This refers to a learner who leverages AI tools and understanding to significantly extend their cognitive abilities, productivity, and capacity for learning. Augmented students are not replaced by AI; rather, they are enhanced by it. They use AI to:",
+  "source": "@site/docs/05-modern-curriculum/concept-of-augmented-students.mdx",
+  "sourceDirName": "05-modern-curriculum",
+  "slug": "/modern-curriculum/concept-of-augmented-students",
+  "permalink": "/docs/modern-curriculum/concept-of-augmented-students",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/05-modern-curriculum/concept-of-augmented-students.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Concept of \"Augmented Students\""
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Modern Curriculum",
+    "permalink": "/docs/modern-curriculum/"
+  },
+  "next": {
+    "title": "Integrating AI tools into coursework",
+    "permalink": "/docs/modern-curriculum/integrating-ai-tools-into-coursework"
+  }
+}

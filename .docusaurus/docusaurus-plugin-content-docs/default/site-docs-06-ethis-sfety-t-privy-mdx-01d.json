@@ -1,0 +1,26 @@
+{
+  "id": "ethis-sfety/t-privy",
+  "title": "Data privacy",
+  "description": "Hardcoded content for Data privacy...",
+  "source": "@site/docs/06-ethis-sfety/t-privy.mdx",
+  "sourceDirName": "06-ethis-sfety",
+  "slug": "/ethis-sfety/t-privy",
+  "permalink": "/docs/ethis-sfety/t-privy",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/06-ethis-sfety/t-privy.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Data privacy"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Legal concerns",
+    "permalink": "/docs/ethis-sfety/legl-onerns"
+  },
+  "next": {
+    "title": "Practical AI Skills",
+    "permalink": "/docs/category/practical-ai-skills"
+  }
+}

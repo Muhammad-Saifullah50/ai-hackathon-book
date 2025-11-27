@@ -1,0 +1,26 @@
+{
+  "id": "future-of-omputer-siene-eution/vision-for-2030-n-eyon",
+  "title": "Vision for 2030 and beyond",
+  "description": "Hardcoded content for Vision for 2030 and beyond...",
+  "source": "@site/docs/07-future-of-omputer-siene-eution/vision-for-2030-n-eyon.mdx",
+  "sourceDirName": "07-future-of-omputer-siene-eution",
+  "slug": "/future-of-omputer-siene-eution/vision-for-2030-n-eyon",
+  "permalink": "/docs/future-of-omputer-siene-eution/vision-for-2030-n-eyon",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/07-future-of-omputer-siene-eution/vision-for-2030-n-eyon.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Vision for 2030 and beyond"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Next-gen classrooms",
+    "permalink": "/docs/future-of-omputer-siene-eution/next-gen-lssrooms"
+  },
+  "next": {
+    "title": "AI Learning System",
+    "permalink": "/docs/category/ai-learning-system"
+  }
+}

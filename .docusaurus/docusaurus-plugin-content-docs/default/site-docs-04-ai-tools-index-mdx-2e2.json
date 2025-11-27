@@ -1,0 +1,29 @@
+{
+  "id": "ai-tools/index",
+  "title": "AI Tools",
+  "description": "The rapid advancement of Artificial Intelligence necessitates a re-evaluation of the skills deemed essential for success in the 21st century. Beyond traditional computer science fundamentals, new competencies are emerging that are critical for navigating and thriving in an AI-driven world. This chapter explores these pivotal skills, emphasizing how they empower individuals to not just utilize AI tools, but to critically engage with them, collaborate effectively, and contribute meaningfully to an increasingly intelligent global society.",
+  "source": "@site/docs/04-ai-tools/index.mdx",
+  "sourceDirName": "04-ai-tools",
+  "slug": "/ai-tools/",
+  "permalink": "/docs/ai-tools/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/04-ai-tools/index.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "sidebar_label": "AI Tools",
+    "title": "AI Tools"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "AI Tools",
+    "permalink": "/docs/category/ai-tools"
+  },
+  "next": {
+    "title": "Computational thinking",
+    "permalink": "/docs/ai-tools/computational-thinking"
+  }
+}

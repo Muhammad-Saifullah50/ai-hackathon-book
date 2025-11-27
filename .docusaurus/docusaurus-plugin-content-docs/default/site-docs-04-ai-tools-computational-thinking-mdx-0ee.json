@@ -1,0 +1,26 @@
+{
+  "id": "ai-tools/computational-thinking",
+  "title": "Computational thinking",
+  "description": "Computational thinking is a set of problem-solving skills and techniques that draw on concepts fundamental to computer science. It's not about programming itself, but about thinking like a computer scientist to formulate problems and express solutions in a way that a computer can execute. Key components include:",
+  "source": "@site/docs/04-ai-tools/computational-thinking.mdx",
+  "sourceDirName": "04-ai-tools",
+  "slug": "/ai-tools/computational-thinking",
+  "permalink": "/docs/ai-tools/computational-thinking",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/04-ai-tools/computational-thinking.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Computational thinking"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "AI Tools",
+    "permalink": "/docs/ai-tools/"
+  },
+  "next": {
+    "title": "Data literacy",
+    "permalink": "/docs/ai-tools/data-literacy"
+  }
+}

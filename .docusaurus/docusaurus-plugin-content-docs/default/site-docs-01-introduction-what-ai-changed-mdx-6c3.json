@@ -1,0 +1,26 @@
+{
+  "id": "introduction/what-ai-changed",
+  "title": "What AI changed",
+  "description": "Artificial Intelligence, particularly with recent advancements in machine learning and large language models, has introduced a paradigm shift unprecedented in scale and scope. AI is no longer a niche academic field but a ubiquitous force influencing everything from search engines to medical diagnostics. For computer science education, this means not just new topics to teach, but new ways to teach and learn. AI tools can assist in coding, debugging, and even generating educational content. The challenge and opportunity lie in harnessing these changes to empower students and educators alike, ensuring that CS education remains relevant, rigorous, and inspiring.",
+  "source": "@site/docs/01-introduction/what-ai-changed.mdx",
+  "sourceDirName": "01-introduction",
+  "slug": "/introduction/what-ai-changed",
+  "permalink": "/docs/introduction/what-ai-changed",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/01-introduction/what-ai-changed.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "What AI changed"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Evolution of CS education",
+    "permalink": "/docs/introduction/evolution-of-cs-education"
+  },
+  "next": {
+    "title": "Why this book matters",
+    "permalink": "/docs/introduction/why-this-book-matters"
+  }
+}

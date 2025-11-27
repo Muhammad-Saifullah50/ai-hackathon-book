@@ -1,0 +1,26 @@
+{
+  "id": "practical-ai-skills/llm-powered-tools-in-education",
+  "title": "LLM-powered tools in education",
+  "description": "Large Language Models (LLMs) are at the forefront of AI's impact on education, giving rise to a new generation of intelligent tools. These tools are capable of understanding, generating, and summarizing human language with remarkable fluency.",
+  "source": "@site/docs/06-practical-ai-skills/llm-powered-tools-in-education.mdx",
+  "sourceDirName": "06-practical-ai-skills",
+  "slug": "/practical-ai-skills/llm-powered-tools-in-education",
+  "permalink": "/docs/practical-ai-skills/llm-powered-tools-in-education",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/06-practical-ai-skills/llm-powered-tools-in-education.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "LLM-powered tools in education"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "IDEs, Cloud Tools, Code Assistants",
+    "permalink": "/docs/practical-ai-skills/ides-cloud-tools-code-assistants"
+  },
+  "next": {
+    "title": "RAG systems for students",
+    "permalink": "/docs/practical-ai-skills/rag-systems-for-students"
+  }
+}

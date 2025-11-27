@@ -1,0 +1,26 @@
+{
+  "id": "skills-neee-in-the-i-er/prompt-engineering",
+  "title": "Prompt engineering",
+  "description": "Hardcoded content for Prompt engineering...",
+  "source": "@site/docs/03-skills-neee-in-the-i-er/prompt-engineering.mdx",
+  "sourceDirName": "03-skills-neee-in-the-i-er",
+  "slug": "/skills-neee-in-the-i-er/prompt-engineering",
+  "permalink": "/docs/skills-neee-in-the-i-er/prompt-engineering",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/03-skills-neee-in-the-i-er/prompt-engineering.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Prompt engineering"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Computational thinking",
+    "permalink": "/docs/skills-neee-in-the-i-er/omputtionl-thinking"
+  },
+  "next": {
+    "title": "Data literacy",
+    "permalink": "/docs/skills-neee-in-the-i-er/t-litery"
+  }
+}

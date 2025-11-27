@@ -1,0 +1,26 @@
+{
+  "id": "fountions-of-omputer-siene/omputing-systems-overview",
+  "title": "Computing systems overview",
+  "description": "Hardcoded content for Computing systems overview...",
+  "source": "@site/docs/01-fountions-of-omputer-siene/omputing-systems-overview.mdx",
+  "sourceDirName": "01-fountions-of-omputer-siene",
+  "slug": "/fountions-of-omputer-siene/omputing-systems-overview",
+  "permalink": "/docs/fountions-of-omputer-siene/omputing-systems-overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/01-fountions-of-omputer-siene/omputing-systems-overview.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Computing systems overview"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Historical evolution",
+    "permalink": "/docs/fountions-of-omputer-siene/historil-evolution"
+  },
+  "next": {
+    "title": "Core CS concepts",
+    "permalink": "/docs/fountions-of-omputer-siene/ore-s-onepts"
+  }
+}

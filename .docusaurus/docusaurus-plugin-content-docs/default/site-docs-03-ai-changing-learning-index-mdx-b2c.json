@@ -1,0 +1,29 @@
+{
+  "id": "ai-changing-learning/index",
+  "title": "AI Changing Learning",
+  "description": "Artificial Intelligence is not just transforming industries; it's fundamentally reshaping the landscape of education. This chapter delves into the profound ways AI is altering learning environments, from personalized tutoring systems to automated feedback mechanisms. We explore how AI acts as a paradigm shift, moving beyond traditional pedagogical methods to offer adaptive and data-driven learning experiences. Understanding these changes is crucial for educators to harness AI's potential and for students to navigate an increasingly intelligent learning world.",
+  "source": "@site/docs/03-ai-changing-learning/index.mdx",
+  "sourceDirName": "03-ai-changing-learning",
+  "slug": "/ai-changing-learning/",
+  "permalink": "/docs/ai-changing-learning/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/03-ai-changing-learning/index.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "sidebar_label": "AI Changing Learning",
+    "title": "AI Changing Learning"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "AI Changing Learning",
+    "permalink": "/docs/category/ai-changing-learning"
+  },
+  "next": {
+    "title": "AI as a paradigm shift",
+    "permalink": "/docs/ai-changing-learning/ai-as-a-paradigm-shift"
+  }
+}

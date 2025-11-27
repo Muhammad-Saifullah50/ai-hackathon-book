@@ -1,0 +1,30 @@
+{
+  "id": "ai-learning-system/index",
+  "title": "Future of Computer Science Education",
+  "description": "As Artificial Intelligence continues its relentless march of progress, the very structure and philosophy of computer science education are poised for radical transformation. This final chapter casts a gaze into the future, envisioning what CS education might look like in a world fully integrated with AI. We explore concepts like \"AI-first universities,\" the characteristics of \"next-gen classrooms,\" and the evolving role of educators. Ultimately, we paint a vision for 2030 and beyond, where CS education is dynamic, adaptive, and designed to cultivate human ingenuity in harmonious partnership with artificial intelligence.",
+  "source": "@site/docs/08-ai-learning-system/index.mdx",
+  "sourceDirName": "08-ai-learning-system",
+  "slug": "/future-cs-education",
+  "permalink": "/docs/future-cs-education",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/08-ai-learning-system/index.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 8,
+  "frontMatter": {
+    "sidebar_position": 8,
+    "sidebar_label": "Future of Computer Science Education",
+    "title": "Future of Computer Science Education",
+    "slug": "/future-cs-education"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "AI Learning System",
+    "permalink": "/docs/category/ai-learning-system"
+  },
+  "next": {
+    "title": "AI-first universities",
+    "permalink": "/docs/ai-learning-system/ai-first-universities"
+  }
+}

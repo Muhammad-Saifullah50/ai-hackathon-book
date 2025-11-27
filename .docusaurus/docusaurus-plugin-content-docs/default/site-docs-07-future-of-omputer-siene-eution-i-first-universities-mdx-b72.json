@@ -1,0 +1,26 @@
+{
+  "id": "future-of-omputer-siene-eution/i-first-universities",
+  "title": "AI-first universities",
+  "description": "Hardcoded content for AI-first universities...",
+  "source": "@site/docs/07-future-of-omputer-siene-eution/i-first-universities.mdx",
+  "sourceDirName": "07-future-of-omputer-siene-eution",
+  "slug": "/future-of-omputer-siene-eution/i-first-universities",
+  "permalink": "/docs/future-of-omputer-siene-eution/i-first-universities",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/07-future-of-omputer-siene-eution/i-first-universities.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "AI-first universities"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "How teachers will evolve",
+    "permalink": "/docs/future-of-omputer-siene-eution/how-tehers-will-evolve"
+  },
+  "next": {
+    "title": "Next-gen classrooms",
+    "permalink": "/docs/future-of-omputer-siene-eution/next-gen-lssrooms"
+  }
+}

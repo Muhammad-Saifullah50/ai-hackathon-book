@@ -1,0 +1,26 @@
+{
+  "id": "rise-of-i-in-eution/i-s-prigm-shift",
+  "title": "AI as a paradigm shift",
+  "description": "Hardcoded content for AI as a paradigm shift...",
+  "source": "@site/docs/02-rise-of-i-in-eution/i-s-prigm-shift.mdx",
+  "sourceDirName": "02-rise-of-i-in-eution",
+  "slug": "/rise-of-i-in-eution/i-s-prigm-shift",
+  "permalink": "/docs/rise-of-i-in-eution/i-s-prigm-shift",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/02-rise-of-i-in-eution/i-s-prigm-shift.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "AI as a paradigm shift"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Problem-solving mindset",
+    "permalink": "/docs/foundations/problem-solving-mindset"
+  },
+  "next": {
+    "title": "Limitations & risks",
+    "permalink": "/docs/rise-of-i-in-eution/limittions-risks"
+  }
+}

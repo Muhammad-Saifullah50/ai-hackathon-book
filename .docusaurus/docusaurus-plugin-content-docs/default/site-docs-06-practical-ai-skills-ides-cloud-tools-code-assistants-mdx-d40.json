@@ -1,0 +1,26 @@
+{
+  "id": "practical-ai-skills/ides-cloud-tools-code-assistants",
+  "title": "IDEs, Cloud Tools, Code Assistants",
+  "description": "The modern learning environment for computer science is vastly different from even a decade ago, largely due to sophisticated development tools and cloud infrastructure.",
+  "source": "@site/docs/06-practical-ai-skills/ides-cloud-tools-code-assistants.mdx",
+  "sourceDirName": "06-practical-ai-skills",
+  "slug": "/practical-ai-skills/ides-cloud-tools-code-assistants",
+  "permalink": "/docs/practical-ai-skills/ides-cloud-tools-code-assistants",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/06-practical-ai-skills/ides-cloud-tools-code-assistants.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "IDEs, Cloud Tools, Code Assistants"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "How to build an AI study companion",
+    "permalink": "/docs/practical-ai-skills/how-to-build-an-ai-study-companion"
+  },
+  "next": {
+    "title": "LLM-powered tools in education",
+    "permalink": "/docs/practical-ai-skills/llm-powered-tools-in-education"
+  }
+}

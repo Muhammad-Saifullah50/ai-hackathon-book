@@ -1,0 +1,26 @@
+{
+  "id": "rise-of-i-in-eution/types-of-i-tehnologies-in-lerning",
+  "title": "Types of AI technologies in learning",
+  "description": "Hardcoded content for Types of AI technologies in learning...",
+  "source": "@site/docs/02-rise-of-i-in-eution/types-of-i-tehnologies-in-lerning.mdx",
+  "sourceDirName": "02-rise-of-i-in-eution",
+  "slug": "/rise-of-i-in-eution/types-of-i-tehnologies-in-lerning",
+  "permalink": "/docs/rise-of-i-in-eution/types-of-i-tehnologies-in-lerning",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/02-rise-of-i-in-eution/types-of-i-tehnologies-in-lerning.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Types of AI technologies in learning"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Personalized learning with AI",
+    "permalink": "/docs/rise-of-i-in-eution/personlize-lerning-with-i"
+  },
+  "next": {
+    "title": "AI Changing Learning",
+    "permalink": "/docs/category/ai-changing-learning"
+  }
+}

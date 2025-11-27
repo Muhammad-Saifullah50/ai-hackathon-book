@@ -1,0 +1,26 @@
+{
+  "id": "tools-tehnologies-for-moern-lerners/how-to-uil-n-i-stuy-ompnion",
+  "title": "How to build an AI study companion",
+  "description": "Hardcoded content for How to build an AI study companion...",
+  "source": "@site/docs/05-tools-tehnologies-for-moern-lerners/how-to-uil-n-i-stuy-ompnion.mdx",
+  "sourceDirName": "05-tools-tehnologies-for-moern-lerners",
+  "slug": "/tools-tehnologies-for-moern-lerners/how-to-uil-n-i-stuy-ompnion",
+  "permalink": "/docs/tools-tehnologies-for-moern-lerners/how-to-uil-n-i-stuy-ompnion",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/05-tools-tehnologies-for-moern-lerners/how-to-uil-n-i-stuy-ompnion.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "How to build an AI study companion"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Why traditional curriculum fails",
+    "permalink": "/docs/modern-curriculum/why-traditional-curriculum-fails"
+  },
+  "next": {
+    "title": "IDEs, Cloud Tools, Code Assistants",
+    "permalink": "/docs/tools-tehnologies-for-moern-lerners/ies-lou-tools-oe-ssistnts"
+  }
+}

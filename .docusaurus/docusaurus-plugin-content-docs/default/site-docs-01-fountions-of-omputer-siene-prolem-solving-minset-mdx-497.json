@@ -1,0 +1,26 @@
+{
+  "id": "fountions-of-omputer-siene/prolem-solving-minset",
+  "title": "Problem-solving mindset",
+  "description": "Hardcoded content for Problem-solving mindset...",
+  "source": "@site/docs/01-fountions-of-omputer-siene/prolem-solving-minset.mdx",
+  "sourceDirName": "01-fountions-of-omputer-siene",
+  "slug": "/fountions-of-omputer-siene/prolem-solving-minset",
+  "permalink": "/docs/fountions-of-omputer-siene/prolem-solving-minset",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/01-fountions-of-omputer-siene/prolem-solving-minset.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Problem-solving mindset"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Core CS concepts",
+    "permalink": "/docs/fountions-of-omputer-siene/ore-s-onepts"
+  },
+  "next": {
+    "title": "Introduction",
+    "permalink": "/docs/category/introduction"
+  }
+}

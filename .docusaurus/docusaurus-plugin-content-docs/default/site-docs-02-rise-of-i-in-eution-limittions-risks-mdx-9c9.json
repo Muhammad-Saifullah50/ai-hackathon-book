@@ -1,0 +1,26 @@
+{
+  "id": "rise-of-i-in-eution/limittions-risks",
+  "title": "Limitations & risks",
+  "description": "Hardcoded content for Limitations & risks...",
+  "source": "@site/docs/02-rise-of-i-in-eution/limittions-risks.mdx",
+  "sourceDirName": "02-rise-of-i-in-eution",
+  "slug": "/rise-of-i-in-eution/limittions-risks",
+  "permalink": "/docs/rise-of-i-in-eution/limittions-risks",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/02-rise-of-i-in-eution/limittions-risks.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Limitations & risks"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "AI as a paradigm shift",
+    "permalink": "/docs/rise-of-i-in-eution/i-s-prigm-shift"
+  },
+  "next": {
+    "title": "Personalized learning with AI",
+    "permalink": "/docs/rise-of-i-in-eution/personlize-lerning-with-i"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "ai-changing-learning/limitations-risks",
+  "title": "Limitations & risks",
+  "description": "While AI offers immense potential for education, it's crucial to acknowledge its limitations and potential risks.",
+  "source": "@site/docs/03-ai-changing-learning/limitations-risks.mdx",
+  "sourceDirName": "03-ai-changing-learning",
+  "slug": "/ai-changing-learning/limitations-risks",
+  "permalink": "/docs/ai-changing-learning/limitations-risks",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/03-ai-changing-learning/limitations-risks.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Limitations & risks"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "AI as a paradigm shift",
+    "permalink": "/docs/ai-changing-learning/ai-as-a-paradigm-shift"
+  },
+  "next": {
+    "title": "Personalized learning with AI",
+    "permalink": "/docs/ai-changing-learning/personalized-learning-with-ai"
+  }
+}

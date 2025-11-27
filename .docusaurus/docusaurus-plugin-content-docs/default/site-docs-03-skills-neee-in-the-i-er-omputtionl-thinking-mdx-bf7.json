@@ -1,0 +1,26 @@
+{
+  "id": "skills-neee-in-the-i-er/omputtionl-thinking",
+  "title": "Computational thinking",
+  "description": "Hardcoded content for Computational thinking...",
+  "source": "@site/docs/03-skills-neee-in-the-i-er/omputtionl-thinking.mdx",
+  "sourceDirName": "03-skills-neee-in-the-i-er",
+  "slug": "/skills-neee-in-the-i-er/omputtionl-thinking",
+  "permalink": "/docs/skills-neee-in-the-i-er/omputtionl-thinking",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/ai-hackathon-book/tree/main/docs/03-skills-neee-in-the-i-er/omputtionl-thinking.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Computational thinking"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Human-AI collaboration skills",
+    "permalink": "/docs/skills-neee-in-the-i-er/humn-i-ollortion-skills"
+  },
+  "next": {
+    "title": "Prompt engineering",
+    "permalink": "/docs/skills-neee-in-the-i-er/prompt-engineering"
+  }
+}
